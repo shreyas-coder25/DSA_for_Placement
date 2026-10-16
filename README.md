@@ -189,3 +189,9 @@ Recurrsion | Subsets 2 | ✅
 Category | Problem | Status
 --- | --- | ---
 Recurrsion | Permutation | ✅ 
+
+> Day 27: 16 October 2026
+
+Category | Problem | Status
+--- | --- | ---
+Recurrsion | N Queens | ✅ 
