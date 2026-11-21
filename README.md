@@ -195,3 +195,9 @@ Recurrsion | Permutation | ✅
 Category | Problem | Status
 --- | --- | ---
 Recurrsion | N Queens | ✅ 
+
+> Day 28: 21 November 2026
+
+Category | Problem | Status
+--- | --- | ---
+Recurrsion | Rat in a Maze | ✅ 
