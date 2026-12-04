@@ -201,3 +201,9 @@ Recurrsion | N Queens | ✅
 Category | Problem | Status
 --- | --- | ---
 Recurrsion | Rat in a Maze | ✅ 
+
+> Day 28: 4 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Recurrsion | Combination Sum | ✅ (update using for loop)
