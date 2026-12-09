@@ -207,3 +207,9 @@ Recurrsion | Rat in a Maze | ✅
 Category | Problem | Status
 --- | --- | ---
 Recurrsion | Combination Sum | ✅ (update using for loop)
+
+> Day 28: 9 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Hashing | Match Substring After Replacement | ✅ (Optimize using bitset matching)
