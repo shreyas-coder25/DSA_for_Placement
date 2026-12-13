@@ -202,14 +202,20 @@ Category | Problem | Status
 --- | --- | ---
 Recurrsion | Rat in a Maze | ✅ 
 
-> Day 28: 4 December 2026
+> Day 29: 4 December 2026
 
 Category | Problem | Status
 --- | --- | ---
 Recurrsion | Combination Sum | ✅ (update using for loop)
 
-> Day 28: 9 December 2026
+> Day 30: 9 December 2026
 
 Category | Problem | Status
 --- | --- | ---
 Hashing | Match Substring After Replacement | ✅ (Optimize using bitset matching)
+
+> Day 31: 13 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Math | Pow(x, n) | ✅ (Hard due to constraints)
