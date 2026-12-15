@@ -219,3 +219,10 @@ Hashing | Match Substring After Replacement | ✅ (Optimize using bitset matchin
 Category | Problem | Status
 --- | --- | ---
 Math | Pow(x, n) | ✅ (Hard due to constraints)
+
+> Day 32: 15 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Linked List | Reverse List | ✅ 
+Linked List | Detect Cycle | ✅
