@@ -226,3 +226,11 @@ Category | Problem | Status
 --- | --- | ---
 Linked List | Reverse List | ✅ 
 Linked List | Detect Cycle | ✅
+
+> Day 33: 17 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Linked List | Reorder List | ✅ (Solve using stack and compare)
+Linked List | Merge Sorted List | ✅ 
+Two Pointers | Move Zeroes | ✅ (Practice again)
