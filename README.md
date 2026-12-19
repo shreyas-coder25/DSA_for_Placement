@@ -233,4 +233,11 @@ Category | Problem | Status
 --- | --- | ---
 Linked List | Reorder List | ✅ (Solve using stack and compare)
 Linked List | Merge Sorted List | ✅ 
-Two Pointers | Move Zeroes | ✅ (Practice again)
+Two Pointers | Move Zeroes | ✅ 
+
+> Day 34: 18 December 2026
+
+Category | Problem | Status
+--- | --- | ---
+Linked List | Add Two Numbers | ✅ 
+Linked List | Remove nth node from end | ✅ 
